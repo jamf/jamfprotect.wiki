@@ -15,4 +15,6 @@ The SOAR playbooks available to implement via this integration will continue to 
 * automatic acquisition of specific artefacts off endpoints in response to a positive detection
 * mitigation and remediation activities, such as network isolation of an endpoint
 
+The playbooks themselves are largely scripted workflows, although some are expected to involve other types of management such as Configuration Profiles.
+
 Each SOAR playbook will soon have documentation for their implementation and usage.
