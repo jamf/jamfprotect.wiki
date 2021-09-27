@@ -15,6 +15,7 @@ This variable is used to identify the file created by Jamf Protect as a result o
 
 * The value of this variable must match the value specified in the field of this action in order for the workflow to reset successfully after running, otherwise the device will stay a member of the Jamf Pro Smart Group and the workflow is likely to execute again unexpectedly next time the integration is invoked.
 
+
 ### IRSupportDIR
 This variable is used to define the location of resources used for these incident response workflows.  This includes:
 * resource files for the end-user notification function, such as the IBM Notifier.app and logo files
@@ -30,15 +31,18 @@ The IRSupportDIR is defaulted to /Library/Application Support/IRSupport but may 
 ### artefactAcqusition
 This variable is used to enable or disable acquisition of artefacts (which differ per playbook) via upload to an AWS S3 bucket.
 
+
 ### artefactBackup
 This variable is used to enable or disable backing up of artefacts collected during the playbook in the event that a failed acquisition occurs, such as a failed upload or misconfiguration.
 
 * The variable **backupDIR** is dependent on the **artefactBackup** variable being enabled.  The default directory specified is a sub-directory of that specified in the **IRSupportDIR** variable called ArtefactBackups but this may be altered as desired.  If the backup operation runs and the directory does not exist it will be created.
 
+
 ### moreJamfPro
 This variable is used to enable or disable the execution of additional Jamf Pro Policies that may be called by a custom trigger.  An example workflow may be running an additional Policy to perform more in-depth or general artefact collection in the event of a security event.
 
 * The variable **customTrigger** is dependent on the **moreJamfPro** variable being enabled.  This variable is used to define a custom trigger that will be used to call the additional Policy(s) using the Jamf Pro management framework.
+
 
 ### notifyUser
 This variable is used to enable or disable an end-user notification popup using the [Mac@IBM Notifications](https://marketplace.jamf.com/details/mac-ibm-notifications/) tool.  Refer to the tool's Github repository for help with usage, configuration and deployment.
@@ -48,6 +52,7 @@ This variable is used to enable or disable an end-user notification popup using 
 * The IBM Notifier.app tool must be pre-staged on devices prior to the scripted playbooks executing that use it.  If found to be missing the end-user notification operation will not be executed.
 
 * This variable has various dependent variables that are required in order to configure and execute the IBM Notifier.app.  Refer to the tool documentation linked above for full descriptions and image examples.
+
 
 ### AWS S3 Upload Variables
 These variables are used to perform an upload operation of artefacts from the endpoint to a specified AWS S3 bucket whereby they can be quickly accessed shortly afterwards.
@@ -74,8 +79,10 @@ Some recommended security controls include but are not limited to:
   * By default playbook scripts in this repository will compress files into the **.tar.gz** format
 
 An example IAM managed policy for permitting only upload actions with specified file types to a specific S3 bucket can be found [here](https://aws.amazon.com/premiumsupport/knowledge-center/s3-allow-certain-file-types/).
-
 ## 
+
+
+
 
 ## Common Functions in our SOAR Playbooks
 
