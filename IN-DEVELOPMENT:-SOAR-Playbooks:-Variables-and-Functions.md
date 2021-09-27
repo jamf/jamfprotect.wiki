@@ -95,7 +95,7 @@ There are many functions that are commonplace in the scripted SOAR playbooks in 
 
 Please see below for a detailed breakdown of each function's expected behaviour and required configuration.
 
-### Capture Alert
+### CaptureAlert
 Some SOAR playbook scripts leverage alert data captured from the macOS Unified Log in order to achieve their purpose.  The function itself has no required configuration but Jamf Protect must be configured to permit logging of this data by the agent to the Unified Log, whereby it can be filtered and captured.
 
 **Requirements:**
@@ -105,7 +105,7 @@ Some SOAR playbook scripts leverage alert data captured from the macOS Unified L
 * The _Action_ set for the endpoint (via a Plan) must have the _Local Console Logging_ setting _enabled for Alerts_
 
 
-### Artefact Acquisition
+### AcquireArtefacts
 The default method of artefact acquisition from endpoints used in these playbooks is an upload mechanism to an AWS S3 bucket using the AWS CLI.  This was chosen due to simplicity, security in function as well as the prevalence of this service within business environments.  
 
 **Requirements:**
