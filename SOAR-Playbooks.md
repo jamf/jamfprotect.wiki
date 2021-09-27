@@ -18,3 +18,12 @@ The SOAR playbooks available to implement via this integration will continue to 
 The playbooks themselves are largely scripted workflows, although some are expected to involve other types of management such as Configuration Profiles.
 
 Each SOAR playbook will soon have documentation for their implementation and usage.
+##
+
+## SOAR Playbook Documentation
+See below for documentation specific to each SOAR playbook contained within this repository.  Reference information for variables and functions that are generic and operate across multiple playbooks can be found in the **SOAR Playbooks: Common Variables and Functions** wiki page.
+
+## Quarantined File Acquisition and Removal
+
+
+## Suspicious Persistence - PlistDisguisedAs
