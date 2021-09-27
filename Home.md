@@ -28,7 +28,7 @@ Jamf Protect's GraphQL API can be used to streamline endpoint and configuration 
 
 More information on the Jamf Protect API can be found [here](https://docs.jamf.com/jamf-protect/documentation/Jamf_Protect_API.html).
 
-### Jamf Pro Extension Attributes
+### **[Jamf Pro Extension Attributes](https://github.com/jamf/jamfprotect/wiki/Jamf-Pro-Extension-Attributes)**
 
 Extend Jamf Pro's natively inventory reporting capabilities with customisable data collection regarding Jamf Protect, enabling powerful remediation and conditional access workflows through device management.  
 
