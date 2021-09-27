@@ -21,7 +21,7 @@ This variable is used to define the location of resources used for these inciden
 * resource files for the end-user notification function, such as the IBM Notifier.app and logo files
 * the parent directory for the artefact backup save location, created and/or used when artefact backups are enabled
 
-The IRSupportDIR is defaulted to /Library/Application Support/IRSupport but may be specified to any location that is writeable through a Jamf Pro Policy and script.
+The IRSupportDIR is defaulted to `/Library/Application Support/IRSupport` but may be specified to any location that is writeable through a Jamf Pro Policy and script.
 
 * If using either end-user notifications or artefact backups it is recommended to create this directory on endpoints ahead of time but if a workflow runs that requires the directory and it doesn't already exist, it will be created (although files such as those needed for end-user notification will not be created and must be pre-staged).
 
