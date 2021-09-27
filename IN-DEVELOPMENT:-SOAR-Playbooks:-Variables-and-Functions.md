@@ -1,4 +1,46 @@
-# Common functions in our SOAR Playbooks
+## Common Variables in our SOAR playbooks
+There are some variables that are set and are key for functions across the scripted SOAR playbooks in this repository, such as:
+* analyticEA
+* IRSupportDIR
+* artefactAcqusition
+* artefactBackup
+* moreJamfPro
+* notifyUser
+
+Please see below for a detailed breakdown of their purpose, their defaults and proposed configuration.
+
+### analyticEA
+This variable is used to identify the file created by Jamf Protect as a result of the 'Add to Jamf Pro Smart Group' Analytic action.
+
+The value of this variable must match the value specified in the field of this action in order for the workflow to reset successfully after running, otherwise the device will stay a member of the Jamf Pro Smart Group and the workflow is likely to execute again unexpectedly next time the integration is invoked.
+
+### IRSupportDIR
+This variable is used to define the location of resources used for these incident response workflows.  This includes:
+* resource files for the end-user notification function, such as the IBM Notifier.app and logo files
+* the parent directory for the artefact backup save location, created and/or used when artefact backups are enabled
+
+The IRSupportDIR is defaulted to /Library/Application Support/IRSupport but may be specified to any location that is writeable through a Jamf Pro Policy and script.
+
+If using either end-user notifications or artefact backups it is recommended to create this directory on endpoints ahead of time but if a workflow runs that requires the directory and it doesn't already exist, it will be created (although files such as those needed for end-user notification will not be created and must be pre-staged).
+
+It is recommended to restrict access to this directory from end-users by default.
+
+
+### artefactAcqusition
+
+
+### artefactBackup
+
+
+### moreJamfPro
+
+
+### notifyUser
+
+
+## 
+
+## Common Functions in our SOAR Playbooks
 
 There are many functions that are commonplace in the scripted SOAR playbooks in this repository, such as:
 * Capture alert
@@ -17,6 +59,7 @@ Some SOAR playbook scripts leverage alert data captured from the macOS Unified L
   * Please note that choosing any log level of Warning or higher (the default is Info) will cause summary information about the alert event to be logged to the macOS Unified Log whereby it can be accessed by any user or process on the system
   * **Setting Log Level to higher than Warning is unnecessary and may result in sensitive information being exposed on the endpoint and customers should do so at their own discretion and risk**
 * The _Action_ set for the endpoint (via a Plan) must have the _Local Console Logging_ setting _enabled for Alerts_
+
 
 ### Artefact Acquisition
 The default method of artefact acquisition from endpoints used in these playbooks is an upload mechanism to an AWS S3 bucket using the AWS CLI.  This was chosen due to simplicity, security in function as well as the prevalence of this service within business environments.  
