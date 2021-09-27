@@ -1,4 +1,4 @@
-## Custom Analytic Detections
+## Analytic Detections
 
 Jamf Protect's Analytics feature provide the ability to generically detect unwanted or malicious behaviour on Mac endpoints through logical analysis of events occurring across the system.  
 
