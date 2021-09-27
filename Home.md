@@ -22,13 +22,13 @@ Unified Log filter predicates to streamline rich system, user, application and n
 
 More information on Unified Log filtering can be found [here](https://docs.jamf.com/jamf-protect/documentation/Unified_Logging.html).
 
-### API Queries, Mutations and Scripts
+### [API Queries, Mutations and Scripts](https://github.com/jamf/jamfprotect/wiki/API-Queries,-Mutations-and-Scripts)
 
 Jamf Protect's GraphQL API can be used to streamline endpoint and configuration management, compliance reporting and general tenant management.
 
 More information on the Jamf Protect API can be found [here](https://docs.jamf.com/jamf-protect/documentation/Jamf_Protect_API.html).
 
-### **[Jamf Pro Extension Attributes](https://github.com/jamf/jamfprotect/wiki/Jamf-Pro-Extension-Attributes)**
+### [Jamf Pro Extension Attributes](https://github.com/jamf/jamfprotect/wiki/Jamf-Pro-Extension-Attributes)
 
 Extend Jamf Pro's natively inventory reporting capabilities with customisable data collection regarding Jamf Protect, enabling powerful remediation and conditional access workflows through device management.  
 
