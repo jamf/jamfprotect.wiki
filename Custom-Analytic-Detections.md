@@ -17,7 +17,7 @@ Analytic detections function through the application of predicates against infor
 
 Predicate expressions use Apple’s NSPredicate syntax to define the logic that is evaluated using the data models, such as event and data types, tags, and context items. Predicates can be composed of a series of logical conditions, which can be grouped into additional conditions.
 
-## Custom Analytic Predicates
+## Custom Analytic Detections
 In addition to the Analytics provided and managed by Jamf's Detections Team, customers are able to create and deploy Custom Analytics with the same feature functionality.
 
 Contained within this repository are predicates that can be used to create Custom Analytics that offer extended visibility and detection of events across macOS.  Within each Custom Analytic object is:
