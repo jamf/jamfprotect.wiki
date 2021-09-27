@@ -7,6 +7,8 @@ With Jamf Protect, you can use the same predicate-based filter criteria that are
 * Integrate Jamf Protect with a security information and events management (SIEM) solution.
 * Enable data forwarding to a third party storage solution
 
+More information on this feature can be found [here](https://docs.jamf.com/jamf-protect/documentation/Unified_Logging.html).
+
 ## Unified Log Filters
 Within this repository are many predicate filters that can be used to stream telemetry on a variety of events across macOS.  Filters are available for macOS user, system and network activity, as well as from third-party applications including Jamf Connect and Jamf Pro.
 
