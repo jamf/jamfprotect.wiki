@@ -42,3 +42,6 @@ Afterwards, in the original Terminal window you should see an output from your `
 `2021-09-27 XX:XX:XX.XXXXXX+XXXX 0xXXXXc    Default     0x0                  XXXXX  0    sudo: your-username : 3 incorrect password attempts ; TTY=ttys003 ; PWD=/Users/your-username ; USER=root ; COMMAND=/usr/bin/whoami`
 
 This information (and some additional data from Jamf Protect) is what you can expect to see in your SIEM or Data Forwarding service should you enable this same Unified Log Filter in Jamf Protect on your endpoints.
+
+## Enabling Private Data from the Unified Log
+By default the Unified Log will redact information deemed to be sensitive, generally that which will identify a computer or user.  In some cases, such as that in which the computer is a corporately owned and managed device, there may be a need to ascertain such information and as such, private data logging can be enabled through a configuration profile.  See [this Jamf blog](https://www.jamf.com/blog/unified-logs-how-to-enable-private-data/) for instructions on doing so.
