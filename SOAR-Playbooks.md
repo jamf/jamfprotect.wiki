@@ -28,7 +28,7 @@ This playbook provides the ability to acquire and optionally remove files quaran
 
 **Required Jamf Protect Analytic:**
 
-In order for this playbook to execute a Custom Analytic must be created and deployed to endpoints to monitor for new files created in the `/Library/Application Support/JamfProtect/Quarantine` directory.  The required predicate and settings for creating this Custom Analytic can be found [here in this repository](https://github.com/jamf/jamfprotect/blob/main/Custom%20Analytic%20Detections/ThreatPreventionFileQuaratine).
+In order for this playbook to execute a Custom Analytic must be created and deployed to endpoints to monitor for new files created in the `/Library/Application Support/JamfProtect/Quarantine` directory.  The required predicate and settings for creating this Custom Analytic can be found [here in this repository](https://github.com/jamf/jamfprotect/blob/main/soar_playbooks/custom_analytic_detections/quarantined_file_acquisition_and_removal.sh).
 
 **Variables specific to this playbook:**
 * **files** - this variable will set whether to collect and/or remove just the most recently quarantined file or all files in the quarantine directory.  Expected configuration is:
