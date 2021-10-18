@@ -14,7 +14,7 @@ The Jamf Protect API (like most GraphQL APIs) uses the following query types as 
 A full list of available queries and mutations for the Jamf Protect API can be found [here](https://docs.jamf.com/jamf-protect/documentation/Queries_and_Mutations.html).
 
 ## API Scripts
-You can incorporate Jamf Protect API requests into scripts using common languages that can make HTTP requests, such as Python and Bash.  This repository contains [various scripts](https://github.com/jamf/jamfprotect/tree/main/API%20Queries%2C%20Mutations%20and%20Scripts/Scripts) that can be used to perform such actions as:
+You can incorporate Jamf Protect API requests into scripts using common languages that can make HTTP requests, such as Python and Bash.  This repository contains [various scripts](https://github.com/jamf/jamfprotect/tree/main/jamf_protect_api/scripts) that can be used to perform such actions as:
 * Export all Alert data
 * List and delete all computers that have not checked in within a specified timeframe
 
