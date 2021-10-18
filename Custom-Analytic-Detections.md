@@ -24,7 +24,7 @@ Contained within this repository are predicates that can be used to create Custo
 * A predicate expression
 * The required Sensor Event Type
 * The recommended Analytic Level setting
-* The recommended Action setting
+* The recommended Severity
 
 More information on each of these settings can be found [here](https://docs.jamf.com/jamf-protect/documentation/Analytics.html).
 
