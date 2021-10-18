@@ -22,7 +22,7 @@ The process for implementing these filters in Jamf Protect is straight forward:
 ## Testing Unified Log Filters
 Filtering data from the macOS Unified Log can result in verbose data depending on the predicate used so it is recommended to first test to ensure they provide the data you're seeking.  The easiest method for testing a Unified Log Filter to see the expected resulting data is to use the predicate with the `Log` command in Terminal, afterwards triggering the behaviour you're monitoring for on the same device.
 
-For example, this is the predicate for the [**FailedSudoAccessPasswordAttempts**](https://github.com/jamf/jamfprotect/blob/main/Unified%20Logging%20Filters/FailedSudoAccessPasswordAttempts) Unified Log Filter in this repository:
+For example, this is the predicate for the [**FailedSudoAccessPasswordAttempts**](https://github.com/jamf/jamfprotect/blob/main/unified_log_filters/FailedSudoAccessPasswordAttempts) Unified Log Filter in this repository:
 
 `process == "sudo" AND eventMessage CONTAINS[c] "TTY" AND eventMessage CONTAINS[c] "3 incorrect password attempts"`
 
