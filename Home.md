@@ -4,7 +4,7 @@ This repository is a home for open-source resources built for or to work alongsi
 
 Within the repository you will find:
 
-### [SOAR Playbooks](https://github.com/jamf/jamfprotect/tree/main/soar_playbooks/custom_analytic_detections)
+### [SOAR Playbooks](https://github.com/jamf/jamfprotect/tree/main/soar_playbooks)
 
 Leverage the powerful integration between Jamf Protect and Jamf Pro to rapidly respond to and remediate security incidents on endpoints through automation.
 
