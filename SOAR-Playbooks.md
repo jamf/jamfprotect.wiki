@@ -37,19 +37,3 @@ In order for this playbook to execute a Custom Analytic must be created and depl
 * **deleteFile** - this variable will set whether to delete the quarantined file(s) or leave them in the protected directory
   * "yes" = the quarantined file(s) will be deleted
   * "no" = the quarantined file(s) will not be deleted and will be left in place in the protected directory
-
-
-### Suspicious Persistence - PlistDisguisedAs
-This playbook provides the ability to automatically acquire a suspicious Launch item and it's persisting executable in the event of it's detection by either the **PlistDisguisedAsApple** or **PlistDisguisedAsGoogle** Analytic in Jamf Protect.
-
-**Required Jamf Protect Analytic:**
-
-* PlistDisguisedAsApple
-* PlistDisguisedAsGoogle
-
-**Variables specific to this playbook:**
-
-None.
-
-**Additional configuration:**
-Jamf Protect must have a specific configuration enabled on endpoints in order to achieve the specific nature of this playbook.  For more information please see the [CaptureAlert function documentation](https://github.com/jamf/jamfprotect/wiki/IN-DEVELOPMENT:-SOAR-Playbooks:-Variables-and-Functions#capturealert).
