@@ -87,23 +87,12 @@ An example IAM managed policy for permitting only upload actions with specified 
 ## Common Functions in our SOAR Playbooks
 
 There are many functions that are commonplace in the scripted SOAR playbooks in this repository, such as:
-* Capture alert
 * Artefact acquisition (uploading of files to an AWS S3 bucket)
 * Artefact backup
 * End-user notification
 * Call additional Jamf Pro Policy
 
 Please see below for a detailed breakdown of each function's expected behaviour and required configuration.
-
-### CaptureAlert
-Some SOAR playbook scripts leverage alert data captured from the macOS Unified Log in order to achieve their purpose.  The function itself has no required configuration but Jamf Protect must be configured to permit logging of this data by the agent to the Unified Log, whereby it can be filtered and captured.
-
-**Requirements:**
-* The _Plan_ set for the endpoint must have the _Log Level_ setting configured to _Warning_
-  * Please note that choosing any log level of Warning or higher (the default is Info) will cause summary information about the alert event to be logged to the macOS Unified Log whereby it can be accessed by any user or process on the system
-  * **Setting Log Level to higher than Warning is unnecessary and may result in sensitive information being exposed on the endpoint and customers should do so at their own discretion and risk**
-* The _Action_ set for the endpoint (via a Plan) must have the _Local Console Logging_ setting _enabled for Alerts_
-
 
 ### AcquireArtefacts
 The default method of artefact acquisition from endpoints used in these playbooks is an upload mechanism to an AWS S3 bucket using the AWS CLI.  This was chosen due to simplicity, security in function as well as the prevalence of this service within business environments.  
