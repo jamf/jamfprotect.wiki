@@ -31,8 +31,6 @@ We can easily test the results of this predicate by:
 
 `log stream --info --predicate 'process == "sudo" AND eventMessage CONTAINS[c] "TTY" AND eventMessage CONTAINS[c] "3 incorrect password attempts"'`
 
-#### Using the `--info` arg will reveal more logging and more accurately reflects the data that will be filtered by Jamf Protect
-
 2. Open a second window of Terminal (command + n key) and type this command:
 
 `sudo whoami`
