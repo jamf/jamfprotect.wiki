@@ -29,7 +29,7 @@ For example, this is the predicate for the [**FailedSudoAccessPasswordAttempts**
 We can easily test the results of this predicate by:
 1. Open the Terminal app and use the `Log` binary to filter the macOS Unified Log with this predicate by executing this command:
 
-`log stream --info --predicate 'process == "sudo" AND eventMessage CONTAINS[c] "TTY" AND eventMessage CONTAINS[c] "3 incorrect password attempts"'`
+`log stream --predicate 'process == "sudo" AND eventMessage CONTAINS[c] "TTY" AND eventMessage CONTAINS[c] "3 incorrect password attempts"'`
 
 2. Open a second window of Terminal (command + n key) and type this command:
 
